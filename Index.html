@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hamburger Menu</title>
+
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+<link rel="stylesheet" href="styles.css">
+
+
+</head>
+<body>
+  <!-- Navigation Bar -->
+   <div class="navbar">
+    <a href="#" class="logo">XLR8</a>
+
+
+   <!-- Hamburger Icon For Mobile View -->
+   
+   <!-- The 'menu-toggle' class is used to control the display of the icon -->
+
+      <i class="fas fa-bars menu-toggle" onclick="toggleMenu()"></i>
+
+<!-- Navigation Menu -->
+    <div id="menu" class="menu">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+    </div>
+
+   </div>
+
+
+   <!-- Main Content Section -->
+    <section>
+      <div class="content">
+        <h1 class="h1-1">Welcome To My Website</h1>
+        <p class="p-1">This is a sample webpage to demonstarte a responsive navigation menu.</p>
+      </div>
+
+      <div class="img">
+        <img class="img-1" src="Img.WEBP" alt="Picture of Electronics">
+      </div>
+    </section>
+
+
+    <script>
+      function toggleMenu() {
+        const menu = document.getElementById("menu");
+        menu.classList.toggle("active");
+      }
+    </script>
+
+
+</body>
+</html>

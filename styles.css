@@ -1,0 +1,144 @@
+/* General Reset to remove defualt margins and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar Styles */
+.navbar {
+  background-color: black;
+  padding: 10px 20px; /* Spacing inside navbar */
+  display: flex; /* Use flexbox for layout */
+  justify-content: space-between; /* Space between items */
+  align-items: center; /* Center items Vertically */
+}
+
+/* Logo Styles */
+.logo {
+  color: white;
+  font-size: 24px;
+  text-decoration: none; /* Remove Underline */
+}
+
+/* Hamburger Icon Styles */
+.menu-toggle {
+  color: white; /* White icon color */
+  font-size: 24px; /* Icon Size */
+  cursor: pointer; /* Pointer cursor on hover */
+  display: none; /* Hidden by default, shown on smaller screens */
+  font-style: normal; /* Ensure the icon displays correctly */
+  transition: all .25s ease-in-out; /* Smooth transition for menu */
+
+}
+
+/* Menu List Styles */
+.menu ul{
+  list-style: none; /* Removes bullet points */
+  display: flex; 
+  gap: 50px;
+}
+
+.menu li {
+  margin-left: 20px; /* Space between menu items */
+}
+
+/* Menu Link Styles */
+.menu a {
+color: white;
+text-decoration: none; /* Remove Underline and link color */
+font-size: 18px;
+}
+
+.menu a:hover {
+  color: antiquewhite; /* Color change when hovered over menu items */
+ }
+
+
+/* Content Styles */
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  gap: 30px;
+  padding: 20px;
+}
+
+.h1-1 {
+  font-size: 50px;
+  text-align: center;
+}
+
+.p-1 {
+  font-size: 30px;
+  text-align: center;
+}
+
+.img {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.img-1 {
+  width: 50vh;
+  height: 35vh;
+  object-fit: cover;
+  border: black 2px solid;
+  border-radius: 15px;
+}
+
+/* Media Query for Mobile View - Applies styles when screen width is 599px or less */
+@media only screen and (max-width: 599px) {
+  /* Hamburger Icon Settings */
+  .menu-toggle {
+    display: block; /* Changes from 'none' to 'block' to show the hamburger icon on mobile */
+  }
+
+  /* Mobile Menu Container - Default Hidden State */
+  .menu {
+    /* Visibility and Animation Properties */
+    overflow: hidden; /* Hides any content that exceeds max-height */
+    max-height: 0; /* Collapses the menu to 0 height when closed */
+    opacity: 0; /* Makes menu fully transparent when closed */
+    
+    /* Layout Properties */
+    flex-direction: column; /* Stacks menu items vertically */
+    position: absolute; /* Takes menu out of normal document flow */
+    top: 60px; /* Positions menu 60px from top (below navbar) */
+    left: 0; /* Stretches menu to full width */
+    right: 0; /* Stretches menu to full width */
+    z-index: 100; /* Ensures menu appears above other content */
+    
+    /* Visual Properties */
+    background-color: black; /* Matches navbar background */
+    padding: 0; /* Removes padding when closed */
+    color: white; /* Sets text color */
+    transform: translateY(-15px); /* Slightly moves menu up when closed */
+    /* Animation Settings */
+    transition: all 0.25s ease-in-out; /* Smooth transition for height/opacity changes */
+  }
+
+  /* Mobile Menu - Active/Open State */
+  .menu.active {
+    max-height: 300px; /* Expands menu to show all items */
+    opacity: 1; /* Makes menu fully visible */
+    padding: 20px 0; /* Adds vertical padding when open */
+    transform: translateY(0); /* Resets position to normal when open */
+  }
+
+  /* Mobile Menu List Container */
+  .menu ul {
+    flex-direction: column; /* Stacks list items vertically */
+    align-items: center; /* Centers items horizontally */
+    gap: 20px; /* Adds space between menu items */
+  }
+
+  /* Mobile Menu List Items */
+  .menu li {
+    margin: 10px 0; /* Adds vertical spacing between list items */
+  }
+}
